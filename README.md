@@ -40,7 +40,8 @@
 ## 🐳 Запуск через Docker (Рекомендуемый)
 
 ```text
-Это самый простой способ запустить проект. Вам не нужно устанавливать Python, Node.js или PostgreSQL — всё уже упаковано в контейнеры. Единственное требование — установленный Docker Desktop (для Windows/Mac) или Docker Engine (для Linux).
+Это самый простой способ запустить проект. Вам не нужно устанавливать Python, Node.js или PostgreSQL — всё уже упаковано в контейнеры. 
+Единственное требование — установленный Docker Desktop (для Windows/Mac) или Docker Engine (для Linux).
 
 1. Клонируйте репозиторий и перейдите в папку проекта:
    git clone https://github.com/ваш-логин/project-manager.git
