@@ -1,0 +1,11 @@
+﻿#:schema https://docs.onreza.ru/schemas/onreza-project-v1.schema.json
+
+[project]
+id = "01a22167-ed94-7fa4-b847-51a60b7f3994"
+name = "task-manager-backend"
+
+[deploy]
+compute = "process"
+runtime = "python"
+application = "app.main:app"
+server = "uvicorn"
