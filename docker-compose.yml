@@ -1,0 +1,39 @@
+﻿version: '3.8'
+
+services:
+  # Контейнер с базой данных
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: taskmanager
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432" # Опционально, чтобы можно было подключиться извне для отладки
+
+  # Контейнер с бэкендом
+  backend:
+    build: .
+    environment:
+      # Важно: используем имя сервиса 'db' в качестве хоста, а не localhost
+      - DATABASE_URL=postgresql+psycopg://user:password@db:5432/taskmanager
+      - SECRET_KEY=твой_секретный_ключ
+      - ALGORITHM=HS256
+      - ACCESS_TOKEN_EXPIRE_DAYS=30
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+
+  # Контейнер с фронтендом
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
