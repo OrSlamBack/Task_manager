@@ -24,7 +24,6 @@
 
 ## 📸 Скриншоты
 
-_Здесь будут скриншоты вашего приложения_
 ![Страница входа](screenshots/login.png)
 ![Список проектов](screenshots/projects.png)
 ![Задачи в проекте](screenshots/tasks.png)
