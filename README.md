@@ -48,7 +48,7 @@
 Единственное требование — установленный Docker Desktop (для Windows/Mac) или Docker Engine (для Linux).
 
 1. Клонируйте репозиторий и перейдите в папку проекта:
-   git clone https://github.com/ваш-логин/project-manager.git
+   git clone https://github.com/OrSlamBack/project-manager.git
    cd project-manager
 
 2. Запустите контейнеры:
